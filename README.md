@@ -4,7 +4,7 @@
 
 Team 36, "The Retention Analysts". Final project for the Machine Learning course.
 
-**Live app:** https://team36-churn.streamlit.app
+**Live app:** [https://team36-churn.streamlit.app](https://finalml-team36.streamlit.app/)
 
 ## What it does
 The app predicts whether a telecom customer is likely to churn (leave the company).
